@@ -1,0 +1,71 @@
+{
+  "item": {
+    "id": "com.baka.wristgomoku",
+    "restype": "quick_app",
+    "name": "腕上五子棋",
+    "description": "# 简介\n\n一款基于AerisUI制作的小米手环五子棋，正常可单人或单机多人游玩，搭配Astrolink模块可以多人联机\n\n# 联机教程\n\n### 前置\n\n* Canopus\n* Astrolink\n* 至少2台支持Astrolink和Canopus的设备\n\n### 创建房间\n\n1. 房主创建房间\n2. 选择公共还是私密房间。公共房间所有人都能扫描到，也可以用房号加入。私密房间仅能通过房号加入。\n3. 等待玩家加入\n\n### 加入房间\n\n1. 选择扫描还是输入房号\n2. 申请加入\n3. 等待房主同意",
+    "preview": [
+      "media/1798657820288.png",
+      "media/1798657812062.png",
+      "media/1798657822956.png",
+      "media/1798657816309.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "Nyx233",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=%2FL1z97zbLuGiGaQV%2BxB0f6mvPwv0laeS%2FjyGM2GGfYGXkjFKD9s%2BVa6SASG9L1Zg&busi_data=eyJncm91cENvZGUiOiIyNDYwMTMwMjciLCJ0b2tlbiI6InhsQ0lWR3ljdVlac1FNbWtmcm9obDZ1R1hCY3phdHJiLzJjbGxUQ0pxU0c1SG9ESkdzOXc1ZTJUeDhnQTZwTU0iLCJ1aW4iOiIyMTcxNjkyNTgwIn0%3D&data=bhsIQamZ2ZR13_rXXisZVZTkrgqwnZwEAgJ2ePWMhZNMqwe7bJkW1wdJ2wdzG-iJ_X-90cP_QmIfA-phSC53Pg&svctype=4&tempid=h5_group_info",
+      "icon": "chat-circle-dots"
+    }
+  ],
+  "downloads": {
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.baka.wristgomoku.release.1.0.0.rpk",
+      "versionCode": 1,
+      "sha256": "ee5fbdcf753816771596c4d77dd3c5a0bec9023aab8fe83b7f2d21ef6bff749e"
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.baka.wristgomoku.release.1.0.0.rpk",
+      "versionCode": 1,
+      "sha256": "ee5fbdcf753816771596c4d77dd3c5a0bec9023aab8fe83b7f2d21ef6bff749e"
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.baka.wristgomoku.release.1.0.0.rpk",
+      "versionCode": 1,
+      "sha256": "ee5fbdcf753816771596c4d77dd3c5a0bec9023aab8fe83b7f2d21ef6bff749e"
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ],
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        }
+      ]
+    },
+    "resourceCryptoV2": {
+      "xmb11": "ee5fbdcf753816771596c4d77dd3c5a0bec9023aab8fe83b7f2d21ef6bff749e",
+      "xmb11nfc": "ee5fbdcf753816771596c4d77dd3c5a0bec9023aab8fe83b7f2d21ef6bff749e",
+      "xmb10p": "ee5fbdcf753816771596c4d77dd3c5a0bec9023aab8fe83b7f2d21ef6bff749e"
+    }
+  }
+}
